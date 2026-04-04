@@ -1,5 +1,3 @@
-# Aggressive-Maneuver-Stabilization-for-a-Minidrone
-
 # Robust Drone Attitude Stabilization Under External Torque Disturbances
 
 쿼터니언 기반 자세 제어기를 활용한 미니드론의 공격적 기동 복구 및 외부 토크 교란 강건성 연구
